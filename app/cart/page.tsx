@@ -228,24 +228,3 @@ export default function CartPage() {
     </div>
   );
 }
-  return (
-    <div className="grid gap-8 md:grid-cols-[3fr,2fr]">
-      <div className="space-y-4">
-        <h1 className="text-2xl font-semibold tracking-tight">Your cart</h1>
-        <div className="rounded-xl bg-surface shadow-card p-4 text-sm text-text-muted">
-          Cart items will be loaded from the backend service and kept in sync with your account.
-        </div>
-      </div>
-      <aside className="rounded-xl bg-surface shadow-card p-4 space-y-4">
-        <div className="flex items-center justify-between text-sm">
-          <span className="text-text-muted">Subtotal</span>
-          <span className="font-semibold">$0.00</span>
-        </div>
-        <button className="w-full inline-flex items-center justify-center rounded-full bg-brand px-4 py-2 text-sm font-medium text-white shadow-card hover:bg-brand-dark transition">
-          Go to checkout
-        </button>
-      </aside>
-    </div>
-  );
-}
-
