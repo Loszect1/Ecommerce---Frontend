@@ -52,9 +52,9 @@ export async function apiFetch<T>(path: string, options: ApiFetchOptions = {}): 
 
   const url = joinURL(base, path);
 
-  const headers: Record<string, string> = {
-    ...(options.headers ?? {})
-  };
+  const headers: Record<string, string> = Object.fromEntries(
+    Object.entries(options.headers ?? {}).filter(([, v]) => v !== undefined) as [string, string][]
+  );
 
   const method = (options.method ?? "GET").toUpperCase();
   const hasBody = options.body !== undefined && options.body !== null;
