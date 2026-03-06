@@ -30,6 +30,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 <a href="/cart" className="hover:text-brand-dark">
                   Cart
                 </a>
+                <a href="/admin/products" className="hover:text-brand-dark">
+                  Admin
+                </a>
                 <a href="/login" className="hover:text-brand-dark">
                   Login
                 </a>
